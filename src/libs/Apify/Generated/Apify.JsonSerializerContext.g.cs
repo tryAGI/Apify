@@ -15,6 +15,10 @@ namespace Apify
 
             typeof(global::Apify.JsonConverters.ErrorTypeNullableJsonConverter),
 
+            typeof(global::Apify.JsonConverters.UnauthorizedErrorTypeJsonConverter),
+
+            typeof(global::Apify.JsonConverters.UnauthorizedErrorTypeNullableJsonConverter),
+
             typeof(global::Apify.JsonConverters.ActorPermissionLevelJsonConverter),
 
             typeof(global::Apify.JsonConverters.ActorPermissionLevelNullableJsonConverter),
@@ -42,6 +46,10 @@ namespace Apify
             typeof(global::Apify.JsonConverters.ActorNoticeJsonConverter),
 
             typeof(global::Apify.JsonConverters.ActorNoticeNullableJsonConverter),
+
+            typeof(global::Apify.JsonConverters.GitIntegrationUnauthorizedErrorTypeJsonConverter),
+
+            typeof(global::Apify.JsonConverters.GitIntegrationUnauthorizedErrorTypeNullableJsonConverter),
 
             typeof(global::Apify.JsonConverters.WebhookEventTypeJsonConverter),
 
@@ -201,6 +209,8 @@ namespace Apify
 
             typeof(global::Apify.JsonConverters.ListOfActorsJsonConverter),
 
+            typeof(global::Apify.JsonConverters.UnauthorizedErrorDetailJsonConverter),
+
             typeof(global::Apify.JsonConverters.PayPerEventActorPricingInfoJsonConverter),
 
             typeof(global::Apify.JsonConverters.PricePerDatasetItemActorPricingInfoJsonConverter),
@@ -210,6 +220,8 @@ namespace Apify
             typeof(global::Apify.JsonConverters.FreeActorPricingInfoJsonConverter),
 
             typeof(global::Apify.JsonConverters.ActorRunPricingInfoJsonConverter),
+
+            typeof(global::Apify.JsonConverters.GitIntegrationUnauthorizedErrorDetailJsonConverter),
 
             typeof(global::Apify.JsonConverters.ListOfWebhookResourcesJsonConverter),
 
@@ -297,7 +309,9 @@ namespace Apify
 
             typeof(global::Apify.JsonConverters.AnyOfJsonConverter<global::Apify.PutItemsErrorResponse, global::Apify.ErrorResponse>),
 
-            typeof(global::Apify.JsonConverters.AnyOfJsonConverter<global::Apify.UserPublicInfoResponse, global::Apify.UserPrivateInfoResponse>),
+            typeof(global::Apify.JsonConverters.AnyOfJsonConverter<global::Apify.UserPublicInfoResponse, global::Apify.UserPrivateInfoResponse, global::Apify.UserProxyInfoResponse>),
+
+            typeof(global::Apify.JsonConverters.AnyOfJsonConverter<global::Apify.UserPrivateInfoResponse, global::Apify.UserProxyInfoResponse>),
 
             typeof(global::Apify.JsonConverters.UnixTimestampJsonConverter),
         })]
@@ -322,6 +336,10 @@ namespace Apify
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.ErrorType), TypeInfoPropertyName = "ErrorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.ErrorDetail))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.ErrorResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UnauthorizedErrorType), TypeInfoPropertyName = "UnauthorizedErrorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UnauthorizedErrorDetail), TypeInfoPropertyName = "UnauthorizedErrorDetail2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UnauthorizedErrorDetailVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UnauthorizedError))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.ActorPermissionLevel), TypeInfoPropertyName = "ActorPermissionLevel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.WritableVersionSourceType), TypeInfoPropertyName = "WritableVersionSourceType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.EnvVarRequest))]
@@ -382,6 +400,10 @@ namespace Apify
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.VersionResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UpdateVersionRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UpdateBuildOnPushRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.GitIntegrationUnauthorizedErrorType), TypeInfoPropertyName = "GitIntegrationUnauthorizedErrorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.GitIntegrationUnauthorizedErrorDetail), TypeInfoPropertyName = "GitIntegrationUnauthorizedErrorDetail2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.GitIntegrationUnauthorizedErrorDetailVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.GitIntegrationUnauthorizedError))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.ListOfEnvVars))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.ListOfEnvVarsResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.EnvVarResponse))]
@@ -624,6 +646,7 @@ namespace Apify
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, global::Apify.CurrentPricingInfoTieredPricing2>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.CurrentPricingInfoTieredPricing2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.StoreActor))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.StoreActorStats))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.StoreActorInputSchema))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, global::Apify.StoreActorInputSchemaProperties2>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.StoreActorInputSchemaProperties2))]
@@ -644,6 +667,9 @@ namespace Apify
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.EffectivePlatformFeatures))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UserPrivateInfo))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UserPrivateInfoResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UserProxyInfo))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UserProxyInfoPlan))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UserProxyInfoResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UsageCycle))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.PriceTier))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UsageItem))]
@@ -729,7 +755,8 @@ namespace Apify
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.ActorTaskRunsPostResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.ActorTaskRunsLastGetResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.PostChargeRunResponse))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.AnyOf<global::Apify.UserPublicInfoResponse, global::Apify.UserPrivateInfoResponse>), TypeInfoPropertyName = "AnyOfUserPublicInfoResponseUserPrivateInfoResponse2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.AnyOf<global::Apify.UserPublicInfoResponse, global::Apify.UserPrivateInfoResponse, global::Apify.UserProxyInfoResponse>), TypeInfoPropertyName = "AnyOfUserPublicInfoResponseUserPrivateInfoResponseUserProxyInfoResponse2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.AnyOf<global::Apify.UserPrivateInfoResponse, global::Apify.UserProxyInfoResponse>), TypeInfoPropertyName = "AnyOfUserPrivateInfoResponseUserProxyInfoResponse2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Apify.ActorListItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Apify.AnyOf<global::Apify.SourceCodeFile, global::Apify.SourceCodeFolder>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Apify.EnvVarRequest>))]

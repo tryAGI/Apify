@@ -23,7 +23,15 @@ namespace Apify
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.ErrorType), TypeInfoPropertyName = "ErrorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.ErrorDetail))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.ErrorResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UnauthorizedErrorType), TypeInfoPropertyName = "UnauthorizedErrorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UnauthorizedErrorDetail), TypeInfoPropertyName = "UnauthorizedErrorDetail2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UnauthorizedErrorDetailVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UnauthorizedError))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<string>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.GitIntegrationUnauthorizedErrorType), TypeInfoPropertyName = "GitIntegrationUnauthorizedErrorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.GitIntegrationUnauthorizedErrorDetail), TypeInfoPropertyName = "GitIntegrationUnauthorizedErrorDetail2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.GitIntegrationUnauthorizedErrorDetailVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.GitIntegrationUnauthorizedError))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, int>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UserProfile))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UserPublicInfo))]
@@ -37,6 +45,9 @@ namespace Apify
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.EffectivePlatformFeatures))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UserPrivateInfo))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UserPrivateInfoResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UserProxyInfo))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UserProxyInfoPlan))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UserProxyInfoResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.GitProviderWorkspace))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.GitProviderIntegration))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.GitProviderIntegrationProvider), TypeInfoPropertyName = "GitProviderIntegrationProvider2")]
@@ -52,16 +63,22 @@ namespace Apify
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.RegisterDeploymentKeyRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.RegisterDeploymentKeyResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.RegisterDeploymentKeyResponseData))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.AnyOf<global::Apify.UserPublicInfoResponse, global::Apify.UserPrivateInfoResponse>), TypeInfoPropertyName = "AnyOfUserPublicInfoResponseUserPrivateInfoResponse2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.AnyOf<global::Apify.UserPublicInfoResponse, global::Apify.UserPrivateInfoResponse, global::Apify.UserProxyInfoResponse>), TypeInfoPropertyName = "AnyOfUserPublicInfoResponseUserPrivateInfoResponseUserProxyInfoResponse2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.AnyOf<global::Apify.UserPrivateInfoResponse, global::Apify.UserProxyInfoResponse>), TypeInfoPropertyName = "AnyOfUserPrivateInfoResponseUserProxyInfoResponse2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(int?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTime?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(double?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.ErrorType?), TypeInfoPropertyName = "NullableErrorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UnauthorizedErrorType?), TypeInfoPropertyName = "NullableUnauthorizedErrorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UnauthorizedErrorDetail?), TypeInfoPropertyName = "NullableUnauthorizedErrorDetail2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.GitIntegrationUnauthorizedErrorType?), TypeInfoPropertyName = "NullableGitIntegrationUnauthorizedErrorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.GitIntegrationUnauthorizedErrorDetail?), TypeInfoPropertyName = "NullableGitIntegrationUnauthorizedErrorDetail2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UserPlanMonitoringLevel?), TypeInfoPropertyName = "NullableUserPlanMonitoringLevel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.GitProviderIntegrationProvider?), TypeInfoPropertyName = "NullableGitProviderIntegrationProvider2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.GitRepoFileEncoding?), TypeInfoPropertyName = "NullableGitRepoFileEncoding2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.AnyOf<global::Apify.UserPublicInfoResponse, global::Apify.UserPrivateInfoResponse>?), TypeInfoPropertyName = "NullableAnyOfUserPublicInfoResponseUserPrivateInfoResponse2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.AnyOf<global::Apify.UserPublicInfoResponse, global::Apify.UserPrivateInfoResponse, global::Apify.UserProxyInfoResponse>?), TypeInfoPropertyName = "NullableAnyOfUserPublicInfoResponseUserPrivateInfoResponseUserProxyInfoResponse2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.AnyOf<global::Apify.UserPrivateInfoResponse, global::Apify.UserProxyInfoResponse>?), TypeInfoPropertyName = "NullableAnyOfUserPrivateInfoResponseUserProxyInfoResponse2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Apify.ProxyGroup>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Apify.GitProviderWorkspace>))]
@@ -114,10 +131,13 @@ namespace Apify
         [global::System.ComponentModel.EditorBrowsable(global::System.ComponentModel.EditorBrowsableState.Never)]
         public static void AddConverters(global::System.Text.Json.JsonSerializerOptions options)
         {
+            options.Converters.Add(new global::Apify.JsonConverters.UnauthorizedErrorDetailJsonConverter());
+            options.Converters.Add(new global::Apify.JsonConverters.GitIntegrationUnauthorizedErrorDetailJsonConverter());
             options.Converters.Add(new global::Apify.JsonConverters.OneOfJsonConverter<string, long?>());
             options.Converters.Add(new global::Apify.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
             options.Converters.Add(new global::Apify.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.IList<string>>());
-            options.Converters.Add(new global::Apify.JsonConverters.AnyOfJsonConverter<global::Apify.UserPublicInfoResponse, global::Apify.UserPrivateInfoResponse>());
+            options.Converters.Add(new global::Apify.JsonConverters.AnyOfJsonConverter<global::Apify.UserPublicInfoResponse, global::Apify.UserPrivateInfoResponse, global::Apify.UserProxyInfoResponse>());
+            options.Converters.Add(new global::Apify.JsonConverters.AnyOfJsonConverter<global::Apify.UserPrivateInfoResponse, global::Apify.UserProxyInfoResponse>());
             options.Converters.Add(new global::Apify.JsonConverters.UnixTimestampJsonConverter());
             options.Converters.Add(new LazyEnumJsonConverterFactory());
         }
@@ -144,6 +164,14 @@ namespace Apify
 
                     || typeToConvert == typeof(global::Apify.ErrorType?)
 
+                    || typeToConvert == typeof(global::Apify.UnauthorizedErrorType)
+
+                    || typeToConvert == typeof(global::Apify.UnauthorizedErrorType?)
+
+                    || typeToConvert == typeof(global::Apify.GitIntegrationUnauthorizedErrorType)
+
+                    || typeToConvert == typeof(global::Apify.GitIntegrationUnauthorizedErrorType?)
+
                     || typeToConvert == typeof(global::Apify.UserPlanMonitoringLevel)
 
                     || typeToConvert == typeof(global::Apify.UserPlanMonitoringLevel?)
@@ -169,6 +197,26 @@ namespace Apify
                 if (typeToConvert == typeof(global::Apify.ErrorType?))
                 {
                     return new global::Apify.JsonConverters.ErrorTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Apify.UnauthorizedErrorType))
+                {
+                    return new global::Apify.JsonConverters.UnauthorizedErrorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Apify.UnauthorizedErrorType?))
+                {
+                    return new global::Apify.JsonConverters.UnauthorizedErrorTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Apify.GitIntegrationUnauthorizedErrorType))
+                {
+                    return new global::Apify.JsonConverters.GitIntegrationUnauthorizedErrorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Apify.GitIntegrationUnauthorizedErrorType?))
+                {
+                    return new global::Apify.JsonConverters.GitIntegrationUnauthorizedErrorTypeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Apify.UserPlanMonitoringLevel))
