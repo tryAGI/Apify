@@ -24,6 +24,10 @@ namespace Apify
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.ErrorType), TypeInfoPropertyName = "ErrorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.ErrorDetail))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.ErrorResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UnauthorizedErrorType), TypeInfoPropertyName = "UnauthorizedErrorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UnauthorizedErrorDetail), TypeInfoPropertyName = "UnauthorizedErrorDetail2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UnauthorizedErrorDetailVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UnauthorizedError))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.ActorPermissionLevel), TypeInfoPropertyName = "ActorPermissionLevel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(long))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.IntegrationTracking))]
@@ -69,6 +73,8 @@ namespace Apify
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTime?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(double?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.ErrorType?), TypeInfoPropertyName = "NullableErrorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UnauthorizedErrorType?), TypeInfoPropertyName = "NullableUnauthorizedErrorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.UnauthorizedErrorDetail?), TypeInfoPropertyName = "NullableUnauthorizedErrorDetail2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.ActorPermissionLevel?), TypeInfoPropertyName = "NullableActorPermissionLevel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(long?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Apify.ScheduleListItemAction?), TypeInfoPropertyName = "NullableScheduleListItemAction2")]
@@ -132,6 +138,7 @@ namespace Apify
         [global::System.ComponentModel.EditorBrowsable(global::System.ComponentModel.EditorBrowsableState.Never)]
         public static void AddConverters(global::System.Text.Json.JsonSerializerOptions options)
         {
+            options.Converters.Add(new global::Apify.JsonConverters.UnauthorizedErrorDetailJsonConverter());
             options.Converters.Add(new global::Apify.JsonConverters.ScheduleListItemActionJsonConverter());
             options.Converters.Add(new global::Apify.JsonConverters.ScheduleListItemJsonConverter());
             options.Converters.Add(new global::Apify.JsonConverters.ListOfSchedulesJsonConverter());
@@ -167,6 +174,10 @@ namespace Apify
 
                     || typeToConvert == typeof(global::Apify.ErrorType?)
 
+                    || typeToConvert == typeof(global::Apify.UnauthorizedErrorType)
+
+                    || typeToConvert == typeof(global::Apify.UnauthorizedErrorType?)
+
                     || typeToConvert == typeof(global::Apify.ActorPermissionLevel)
 
                     || typeToConvert == typeof(global::Apify.ActorPermissionLevel?)
@@ -196,6 +207,16 @@ namespace Apify
                 if (typeToConvert == typeof(global::Apify.ErrorType?))
                 {
                     return new global::Apify.JsonConverters.ErrorTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Apify.UnauthorizedErrorType))
+                {
+                    return new global::Apify.JsonConverters.UnauthorizedErrorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Apify.UnauthorizedErrorType?))
+                {
+                    return new global::Apify.JsonConverters.UnauthorizedErrorTypeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Apify.ActorPermissionLevel))

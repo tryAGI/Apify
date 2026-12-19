@@ -16,6 +16,7 @@ internal static partial class UsersApiGroupCommand
                          command.Subcommands.Add(UsersIntegrationsGitRegisterDeploymentKeyPostCommandApiCommand.Create());
                          command.Subcommands.Add(UsersUserGetCommandApiCommand.Create());
                          command.Subcommands.Add(UsersUsersMeGetCommandApiCommand.Create());
+                         command.Subcommands.Add(UsersUsersMeIdentityGetCommandApiCommand.Create());
         CustomizeCommand(ref command);
         return command;
     }

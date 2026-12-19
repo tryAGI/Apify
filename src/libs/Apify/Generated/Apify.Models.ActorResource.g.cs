@@ -45,7 +45,7 @@ namespace Apify
         public string? Description { get; set; }
 
         /// <summary>
-        ///
+        /// Deprecated. Use `defaultRunOptions.restartOnError` instead.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("restartOnError")]
         [global::System.Obsolete("This property marked as deprecated.")]
@@ -117,6 +117,24 @@ namespace Apify
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("isDeprecated")]
         public bool? IsDeprecated { get; set; }
+
+        /// <summary>
+        /// Whether the Actor is listed in Apify Store. `null` while the listing is pending.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("isListed")]
+        public bool? IsListed { get; set; }
+
+        /// <summary>
+        /// The date and time the Actor was last listed in Apify Store. Follows the ISO 8601 format. Delisting the Actor doesn't clear this value.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("listedAt")]
+        public global::System.DateTime? ListedAt { get; set; }
+
+        /// <summary>
+        /// The date and time the Actor was last delisted from Apify Store. Follows the ISO 8601 format. Listing the Actor again doesn't clear this value.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("delistedAt")]
+        public global::System.DateTime? DelistedAt { get; set; }
 
         /// <summary>
         /// The Actor's public SSH key, used as a deployment key for private Git repositories. Returned only by the get Actor endpoint.
@@ -263,6 +281,15 @@ namespace Apify
         /// <param name="isDeprecated">
         /// Whether the Actor is deprecated.
         /// </param>
+        /// <param name="isListed">
+        /// Whether the Actor is listed in Apify Store. `null` while the listing is pending.
+        /// </param>
+        /// <param name="listedAt">
+        /// The date and time the Actor was last listed in Apify Store. Follows the ISO 8601 format. Delisting the Actor doesn't clear this value.
+        /// </param>
+        /// <param name="delistedAt">
+        /// The date and time the Actor was last delisted from Apify Store. Follows the ISO 8601 format. Listing the Actor again doesn't clear this value.
+        /// </param>
         /// <param name="deploymentKey">
         /// The Actor's public SSH key, used as a deployment key for private Git repositories. Returned only by the get Actor endpoint.
         /// </param>
@@ -325,6 +352,9 @@ namespace Apify
             global::System.Collections.Generic.IList<global::Apify.ActorRunPricingInfo>? pricingInfos,
             global::Apify.ExampleRunInput? exampleRunInput,
             bool? isDeprecated,
+            bool? isListed,
+            global::System.DateTime? listedAt,
+            global::System.DateTime? delistedAt,
             string? deploymentKey,
             string? title,
             global::Apify.TaggedBuilds? taggedBuilds,
@@ -356,6 +386,9 @@ namespace Apify
             this.DefaultRunOptions = defaultRunOptions ?? throw new global::System.ArgumentNullException(nameof(defaultRunOptions));
             this.ExampleRunInput = exampleRunInput;
             this.IsDeprecated = isDeprecated;
+            this.IsListed = isListed;
+            this.ListedAt = listedAt;
+            this.DelistedAt = delistedAt;
             this.DeploymentKey = deploymentKey;
             this.Title = title;
             this.TaggedBuilds = taggedBuilds;
