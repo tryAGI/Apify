@@ -90,21 +90,21 @@ namespace Apify
         public global::Apify.BuildUsage? UsageUsd { get; set; }
 
         /// <summary>
-        ///
+        /// Deprecated. Use `actorDefinition.input` instead.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("inputSchema")]
         [global::System.Obsolete("This property marked as deprecated.")]
         public string? InputSchema { get; set; }
 
         /// <summary>
-        ///
+        /// Deprecated. Use `actorDefinition.readme` instead.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("readme")]
         [global::System.Obsolete("This property marked as deprecated.")]
         public string? Readme { get; set; }
 
         /// <summary>
-        ///
+        /// Deprecated. Use `actorDefinition.changelog` instead.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("changelog")]
         [global::System.Obsolete("This property marked as deprecated.")]
