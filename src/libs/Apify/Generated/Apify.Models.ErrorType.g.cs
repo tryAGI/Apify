@@ -63,10 +63,6 @@ namespace Apify
         /// <summary>
         ///
         /// </summary>
-        ActorPermissionLevelNotSupportedForAgenticPayments,
-        /// <summary>
-        ///
-        /// </summary>
         ActorReviewAlreadyExists,
         /// <summary>
         ///
@@ -75,31 +71,7 @@ namespace Apify
         /// <summary>
         ///
         /// </summary>
-        ActorStandbyNotSupportedForAgenticPayments,
-        /// <summary>
-        ///
-        /// </summary>
         ActorTaskNameNotUnique,
-        /// <summary>
-        ///
-        /// </summary>
-        AgenticPaymentInfoRetrievalError,
-        /// <summary>
-        ///
-        /// </summary>
-        AgenticPaymentInformationMissing,
-        /// <summary>
-        ///
-        /// </summary>
-        AgenticPaymentInsufficientAmount,
-        /// <summary>
-        ///
-        /// </summary>
-        AgenticPaymentProviderInternalError,
-        /// <summary>
-        ///
-        /// </summary>
-        AgenticPaymentProviderUnauthorized,
         /// <summary>
         ///
         /// </summary>
@@ -1431,10 +1403,6 @@ namespace Apify
         /// <summary>
         ///
         /// </summary>
-        UnsupportedActorPricingModelForAgenticPayments,
-        /// <summary>
-        ///
-        /// </summary>
         UnsupportedContentEncoding,
         /// <summary>
         ///
@@ -1591,38 +1559,6 @@ namespace Apify
         /// <summary>
         ///
         /// </summary>
-        X402AgenticPaymentAlreadyFinalized,
-        /// <summary>
-        ///
-        /// </summary>
-        X402AgenticPaymentInsufficientAmount,
-        /// <summary>
-        ///
-        /// </summary>
-        X402AgenticPaymentMalformedToken,
-        /// <summary>
-        ///
-        /// </summary>
-        X402AgenticPaymentSettlementFailed,
-        /// <summary>
-        ///
-        /// </summary>
-        X402AgenticPaymentSettlementInProgress,
-        /// <summary>
-        ///
-        /// </summary>
-        X402AgenticPaymentSettlementStuck,
-        /// <summary>
-        ///
-        /// </summary>
-        X402AgenticPaymentUnauthorized,
-        /// <summary>
-        ///
-        /// </summary>
-        X402PaymentRequired,
-        /// <summary>
-        ///
-        /// </summary>
         ZeroInvoice,
     }
 
@@ -1651,16 +1587,9 @@ namespace Apify
                 ErrorType.ActorNotFound => "actor-not-found",
                 ErrorType.ActorNotGithubActor => "actor-not-github-actor",
                 ErrorType.ActorNotPublic => "actor-not-public",
-                ErrorType.ActorPermissionLevelNotSupportedForAgenticPayments => "actor-permission-level-not-supported-for-agentic-payments",
                 ErrorType.ActorReviewAlreadyExists => "actor-review-already-exists",
                 ErrorType.ActorRunFailed => "actor-run-failed",
-                ErrorType.ActorStandbyNotSupportedForAgenticPayments => "actor-standby-not-supported-for-agentic-payments",
                 ErrorType.ActorTaskNameNotUnique => "actor-task-name-not-unique",
-                ErrorType.AgenticPaymentInfoRetrievalError => "agentic-payment-info-retrieval-error",
-                ErrorType.AgenticPaymentInformationMissing => "agentic-payment-information-missing",
-                ErrorType.AgenticPaymentInsufficientAmount => "agentic-payment-insufficient-amount",
-                ErrorType.AgenticPaymentProviderInternalError => "agentic-payment-provider-internal-error",
-                ErrorType.AgenticPaymentProviderUnauthorized => "agentic-payment-provider-unauthorized",
                 ErrorType.AirtableWebhookDeprecated => "airtable-webhook-deprecated",
                 ErrorType.AlreadySubscribedToPaidActor => "already-subscribed-to-paid-actor",
                 ErrorType.ApifyPlanRequiredToUsePaidActor => "apify-plan-required-to-use-paid-actor",
@@ -1993,7 +1922,6 @@ namespace Apify
                 ErrorType.UnknownBuildTag => "unknown-build-tag",
                 ErrorType.UnknownPaymentProvider => "unknown-payment-provider",
                 ErrorType.UnsubscribeTokenInvalid => "unsubscribe-token-invalid",
-                ErrorType.UnsupportedActorPricingModelForAgenticPayments => "unsupported-actor-pricing-model-for-agentic-payments",
                 ErrorType.UnsupportedContentEncoding => "unsupported-content-encoding",
                 ErrorType.UnsupportedFileTypeForIssue => "unsupported-file-type-for-issue",
                 ErrorType.UnsupportedFileTypeImageExpected => "unsupported-file-type-image-expected",
@@ -2033,14 +1961,6 @@ namespace Apify
                 ErrorType.VersionAlreadyExists => "version-already-exists",
                 ErrorType.VersionsSizeExceeded => "versions-size-exceeded",
                 ErrorType.WeakPassword => "weak-password",
-                ErrorType.X402AgenticPaymentAlreadyFinalized => "x402-agentic-payment-already-finalized",
-                ErrorType.X402AgenticPaymentInsufficientAmount => "x402-agentic-payment-insufficient-amount",
-                ErrorType.X402AgenticPaymentMalformedToken => "x402-agentic-payment-malformed-token",
-                ErrorType.X402AgenticPaymentSettlementFailed => "x402-agentic-payment-settlement-failed",
-                ErrorType.X402AgenticPaymentSettlementInProgress => "x402-agentic-payment-settlement-in-progress",
-                ErrorType.X402AgenticPaymentSettlementStuck => "x402-agentic-payment-settlement-stuck",
-                ErrorType.X402AgenticPaymentUnauthorized => "x402-agentic-payment-unauthorized",
-                ErrorType.X402PaymentRequired => "x402-payment-required",
                 ErrorType.ZeroInvoice => "zero-invoice",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
@@ -2065,16 +1985,9 @@ namespace Apify
                 "actor-not-found" => ErrorType.ActorNotFound,
                 "actor-not-github-actor" => ErrorType.ActorNotGithubActor,
                 "actor-not-public" => ErrorType.ActorNotPublic,
-                "actor-permission-level-not-supported-for-agentic-payments" => ErrorType.ActorPermissionLevelNotSupportedForAgenticPayments,
                 "actor-review-already-exists" => ErrorType.ActorReviewAlreadyExists,
                 "actor-run-failed" => ErrorType.ActorRunFailed,
-                "actor-standby-not-supported-for-agentic-payments" => ErrorType.ActorStandbyNotSupportedForAgenticPayments,
                 "actor-task-name-not-unique" => ErrorType.ActorTaskNameNotUnique,
-                "agentic-payment-info-retrieval-error" => ErrorType.AgenticPaymentInfoRetrievalError,
-                "agentic-payment-information-missing" => ErrorType.AgenticPaymentInformationMissing,
-                "agentic-payment-insufficient-amount" => ErrorType.AgenticPaymentInsufficientAmount,
-                "agentic-payment-provider-internal-error" => ErrorType.AgenticPaymentProviderInternalError,
-                "agentic-payment-provider-unauthorized" => ErrorType.AgenticPaymentProviderUnauthorized,
                 "airtable-webhook-deprecated" => ErrorType.AirtableWebhookDeprecated,
                 "already-subscribed-to-paid-actor" => ErrorType.AlreadySubscribedToPaidActor,
                 "apify-plan-required-to-use-paid-actor" => ErrorType.ApifyPlanRequiredToUsePaidActor,
@@ -2407,7 +2320,6 @@ namespace Apify
                 "unknown-build-tag" => ErrorType.UnknownBuildTag,
                 "unknown-payment-provider" => ErrorType.UnknownPaymentProvider,
                 "unsubscribe-token-invalid" => ErrorType.UnsubscribeTokenInvalid,
-                "unsupported-actor-pricing-model-for-agentic-payments" => ErrorType.UnsupportedActorPricingModelForAgenticPayments,
                 "unsupported-content-encoding" => ErrorType.UnsupportedContentEncoding,
                 "unsupported-file-type-for-issue" => ErrorType.UnsupportedFileTypeForIssue,
                 "unsupported-file-type-image-expected" => ErrorType.UnsupportedFileTypeImageExpected,
@@ -2447,14 +2359,6 @@ namespace Apify
                 "version-already-exists" => ErrorType.VersionAlreadyExists,
                 "versions-size-exceeded" => ErrorType.VersionsSizeExceeded,
                 "weak-password" => ErrorType.WeakPassword,
-                "x402-agentic-payment-already-finalized" => ErrorType.X402AgenticPaymentAlreadyFinalized,
-                "x402-agentic-payment-insufficient-amount" => ErrorType.X402AgenticPaymentInsufficientAmount,
-                "x402-agentic-payment-malformed-token" => ErrorType.X402AgenticPaymentMalformedToken,
-                "x402-agentic-payment-settlement-failed" => ErrorType.X402AgenticPaymentSettlementFailed,
-                "x402-agentic-payment-settlement-in-progress" => ErrorType.X402AgenticPaymentSettlementInProgress,
-                "x402-agentic-payment-settlement-stuck" => ErrorType.X402AgenticPaymentSettlementStuck,
-                "x402-agentic-payment-unauthorized" => ErrorType.X402AgenticPaymentUnauthorized,
-                "x402-payment-required" => ErrorType.X402PaymentRequired,
                 "zero-invoice" => ErrorType.ZeroInvoice,
                 _ => null,
             };

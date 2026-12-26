@@ -30,8 +30,8 @@ namespace Apify
         public double? PricePerUnitUsd { get; set; }
 
         /// <summary>
-        /// Tiered price-per-dataset-item pricing, keyed by subscription tier (e.g. `FREE`, `BRONZE`, `SILVER`, `GOLD`,<br/>
-        /// `PLATINUM`, `DIAMOND`). The actual price applied to a run is resolved from the user's tier.
+        /// Price per dataset item, keyed by discount tier. The response always includes `FREE`, `BRONZE`, `SILVER`,<br/>
+        /// and `GOLD`. `PLATINUM` and `DIAMOND` are included only if you own the Actor, have permission to modify the prices, or are on one of those tiers.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("tieredPricing")]
         public global::System.Collections.Generic.Dictionary<string, global::Apify.TieredPricingPerDatasetItemEntry>? TieredPricing { get; set; }
@@ -53,8 +53,8 @@ namespace Apify
         /// on a pricing record.
         /// </param>
         /// <param name="tieredPricing">
-        /// Tiered price-per-dataset-item pricing, keyed by subscription tier (e.g. `FREE`, `BRONZE`, `SILVER`, `GOLD`,<br/>
-        /// `PLATINUM`, `DIAMOND`). The actual price applied to a run is resolved from the user's tier.
+        /// Price per dataset item, keyed by discount tier. The response always includes `FREE`, `BRONZE`, `SILVER`,<br/>
+        /// and `GOLD`. `PLATINUM` and `DIAMOND` are included only if you own the Actor, have permission to modify the prices, or are on one of those tiers.
         /// </param>
         /// <param name="pricingModel"></param>
 #if NET7_0_OR_GREATER

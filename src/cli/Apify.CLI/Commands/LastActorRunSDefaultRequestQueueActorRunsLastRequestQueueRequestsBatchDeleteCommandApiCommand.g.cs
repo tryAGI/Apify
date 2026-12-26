@@ -28,7 +28,7 @@ internal static partial class LastActorRunSDefaultRequestQueueActorRunsLastReque
     private static Option<string> ContentType { get; } = new(
         name: @"--content-type")
     {
-        Description = @"",
+        Description = @"Media type of the request body. Must be `application/json`.",
         DefaultValueFactory = _ => "application/json",
     };
 

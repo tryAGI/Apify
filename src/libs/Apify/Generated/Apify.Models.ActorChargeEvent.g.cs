@@ -30,8 +30,8 @@ namespace Apify
         public double? EventPriceUsd { get; set; }
 
         /// <summary>
-        /// Tiered price-per-event pricing for a single charge event, keyed by subscription tier (e.g. `FREE`, `BRONZE`,<br/>
-        /// `SILVER`, `GOLD`, `PLATINUM`, `DIAMOND`). The actual price applied is resolved from the user's tier.
+        /// Price of a single charge event, keyed by discount tier. The response always includes `FREE`, `BRONZE`, `SILVER`,<br/>
+        /// and `GOLD`. `PLATINUM` and `DIAMOND` are included only if you own the Actor, have permission to modify the prices, or are on one of those tiers.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("eventTieredPricingUsd")]
         public global::System.Collections.Generic.Dictionary<string, global::Apify.TieredPricingPerEventEntry>? EventTieredPricingUsd { get; set; }
@@ -67,8 +67,8 @@ namespace Apify
         /// Flat price per event in USD. Present only for non-tiered events. Mutually exclusive with `eventTieredPricingUsd`.
         /// </param>
         /// <param name="eventTieredPricingUsd">
-        /// Tiered price-per-event pricing for a single charge event, keyed by subscription tier (e.g. `FREE`, `BRONZE`,<br/>
-        /// `SILVER`, `GOLD`, `PLATINUM`, `DIAMOND`). The actual price applied is resolved from the user's tier.
+        /// Price of a single charge event, keyed by discount tier. The response always includes `FREE`, `BRONZE`, `SILVER`,<br/>
+        /// and `GOLD`. `PLATINUM` and `DIAMOND` are included only if you own the Actor, have permission to modify the prices, or are on one of those tiers.
         /// </param>
         /// <param name="isPrimaryEvent">
         /// Whether this event is the Actor's primary chargeable event.
