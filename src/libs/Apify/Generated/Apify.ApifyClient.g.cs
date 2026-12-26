@@ -33,9 +33,11 @@ namespace Apify
     /// :::<br/>
     /// ## Authentication<br/>
     /// &lt;span id="/introduction/authentication"&gt;&lt;/span&gt;<br/>
-    /// **You can find your API token on the<br/>
+    /// **You can create an API token on the<br/>
     /// [Integrations](https://console.apify.com/settings/integrations) page in the<br/>
-    /// Apify Console.**<br/>
+    /// Apify Console.** The Console shows the token only once, right after you create<br/>
+    /// or rotate it, so copy it and store it somewhere safe. For details, see<br/>
+    /// [API token](https://docs.apify.com/account/api-tokens).<br/>
     /// To use your token in a request, either:<br/>
     /// - _(Recommended)_ Add the token to your request's `Authorization` header as `Bearer &lt;token&gt;`.<br/>
     /// E.g., `Authorization: Bearer xxxxxxx`.<br/>
@@ -49,16 +51,11 @@ namespace Apify
     /// For more information, see our<br/>
     /// [integrations](https://docs.apify.com/platform/integrations) documentation.<br/>
     /// ### Agentic payments<br/>
-    /// AI agents can authenticate and pay for Actor runs without an Apify account<br/>
-    /// using agentic payments. Instead of an API token, the request carries a<br/>
-    /// payment credential that both authorizes and pays for the call. Apify supports<br/>
-    /// the [x402 protocol](https://docs.apify.com/platform/integrations/x402)<br/>
-    /// (`PAYMENT-SIGNATURE` header) and<br/>
-    /// [Skyfire](https://docs.apify.com/platform/integrations/skyfire)<br/>
-    /// (`skyfire-pay-id` header).<br/>
-    /// Agents can also pay once with x402 or the<br/>
-    /// [Machine Payments Protocol (MPP)](https://docs.apify.com/integrations/mpp)<br/>
-    /// and receive a temporary API token with a fixed spend cap from the Apify<br/>
+    /// AI agents can pay for Actor runs without an Apify account. An agent pays<br/>
+    /// once with the [x402 protocol](https://docs.apify.com/integrations/x402),<br/>
+    /// the [Machine Payments Protocol (MPP)](https://docs.apify.com/integrations/mpp),<br/>
+    /// a card, or [Skyfire](https://docs.apify.com/integrations/skyfire),<br/>
+    /// and receives a temporary API token with a fixed spend cap from the Apify<br/>
     /// Agent General Interface (AGI) at<br/>
     /// [https://agi.apify.com](https://agi.apify.com). Use that token as a regular<br/>
     /// `Bearer` token.<br/>
@@ -76,14 +73,6 @@ namespace Apify
     /// URL query parameter `?token=[your_token]` (less secure).<br/>
     /// Optionally, you can include the query parameters described in the [Run Actor](/api/v2/actors-runs-post) section to customize your<br/>
     /// run.<br/>
-    /// If you're using Node.js, the best way to run an Actor is using the<br/>
-    /// `Apify.call()` method from the [Apify<br/>
-    /// SDK](https://sdk.apify.com/docs/api/apify#apifycallactid-input-options). It<br/>
-    /// runs the Actor using the account you are currently logged into (determined<br/>
-    /// by the [secret API token](https://console.apify.com/account#/integrations)).<br/>
-    /// The result is an [Actor run<br/>
-    /// object](https://sdk.apify.com/docs/typedefs/actor-run) and its output (if<br/>
-    /// any).<br/>
     /// A typical workflow is as follows:<br/>
     /// 1. Run an Actor or task using the [Run Actor](/api/v2/actors-runs-post) or<br/>
     /// [Run Actor task](/api/v2/actor-task-runs-post) API endpoints.<br/>
@@ -100,6 +89,16 @@ namespace Apify
     /// endpoint. This will ensure that the request waits for 300 seconds (5<br/>
     /// minutes) for the run to finish and returns its output. If the run takes<br/>
     /// longer, the request will time out and throw an error.<br/>
+    /// ### Use the Apify SDK for JavaScript<br/>
+    /// In Node.js, you can run an Actor with the<br/>
+    /// [`Actor.call()`](https://docs.apify.com/sdk/js/reference/class/Actor#call)<br/>
+    /// method of the [Apify SDK](https://docs.apify.com/sdk/js). It starts the<br/>
+    /// Actor with the [API token](https://docs.apify.com/account/api-tokens)<br/>
+    /// from the `APIFY_TOKEN` environment variable or the one you pass to the method.<br/>
+    /// It waits for the run to finish and returns an [Actor<br/>
+    /// run](https://docs.apify.com/sdk/js/reference/interface/ActorRun) object.<br/>
+    /// To get the run's results, read its default dataset with the<br/>
+    /// [Get dataset items](/api/v2/dataset-items-get) endpoint.<br/>
     /// ## Legacy `/v2/acts/` URL prefix<br/>
     /// &lt;span id="/introduction/legacy-acts-prefix"&gt;&lt;/span&gt;<br/>
     /// The `/v2/acts/` prefix is deprecated but still fully functional, and <br/>

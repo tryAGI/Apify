@@ -89,7 +89,10 @@ namespace Apify
             : throw new global::System.InvalidOperationException($"Expected union variant 'PricePerDatasetItem' but the value was {ToString()}.");
 
         /// <summary>
-        /// Rental pricing model, which is no longer supported.
+        /// Rental pricing model, which is no longer supported. Use `PAY_PER_EVENT`<br/>
+        /// (PayPerEventActorPricingInfo), `PRICE_PER_DATASET_ITEM`<br/>
+        /// (PricePerDatasetItemActorPricingInfo) or `FREE` (FreeActorPricingInfo)<br/>
+        /// instead.
         /// </summary>
 #if NET6_0_OR_GREATER
         public global::Apify.FlatPricePerMonthActorPricingInfo? FlatPricePerMonth { get; init; }

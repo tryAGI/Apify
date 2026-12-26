@@ -4,8 +4,8 @@
 namespace Apify
 {
     /// <summary>
-    /// Tiered price-per-event pricing for a single charge event, keyed by subscription tier (e.g. `FREE`, `BRONZE`,<br/>
-    /// `SILVER`, `GOLD`, `PLATINUM`, `DIAMOND`). The actual price applied is resolved from the user's tier.
+    /// Price of a single charge event, keyed by discount tier. The response always includes `FREE`, `BRONZE`, `SILVER`,<br/>
+    /// and `GOLD`. `PLATINUM` and `DIAMOND` are included only if you own the Actor, have permission to modify the prices, or are on one of those tiers.
     /// </summary>
     public sealed partial class TieredPricingPerEvent
     {
