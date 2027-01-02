@@ -11,7 +11,10 @@ namespace Apify
         /// - [Get OpenAPI definition of Actor build](/api/v2/actor-build-openapi-json-get) (`/v2/actor-builds/{buildId}/openapi.json`): Requires only `buildId`.<br/>
         /// Get the OpenAPI definition for a specific Actor build.<br/>
         /// To fetch the default Actor build, simply pass `default` as the `buildId`.<br/>
-        /// Authentication is based on the build's unique ID. No authentication token is required.<br/>
+        /// This endpoint doesn't require the authentication token if the Actor is public or, when you pass a build ID,<br/>
+        /// if the build's owner has [general resource access](https://docs.apify.com/account/collaboration/general-resource-access)<br/>
+        /// set to **Anyone with ID can read**. Otherwise, the token must have access to the build, or to the Actor when you<br/>
+        /// pass `default`.<br/>
         /// :::note<br/>
         /// You can also use the [Get OpenAPI definition of Actor build](/api/v2/actor-build-openapi-json-get) endpoint (`/v2/actor-builds/{buildId}/openapi.json`) to get the OpenAPI definition for a build.<br/>
         /// :::
@@ -37,7 +40,10 @@ namespace Apify
         /// - [Get OpenAPI definition of Actor build](/api/v2/actor-build-openapi-json-get) (`/v2/actor-builds/{buildId}/openapi.json`): Requires only `buildId`.<br/>
         /// Get the OpenAPI definition for a specific Actor build.<br/>
         /// To fetch the default Actor build, simply pass `default` as the `buildId`.<br/>
-        /// Authentication is based on the build's unique ID. No authentication token is required.<br/>
+        /// This endpoint doesn't require the authentication token if the Actor is public or, when you pass a build ID,<br/>
+        /// if the build's owner has [general resource access](https://docs.apify.com/account/collaboration/general-resource-access)<br/>
+        /// set to **Anyone with ID can read**. Otherwise, the token must have access to the build, or to the Actor when you<br/>
+        /// pass `default`.<br/>
         /// :::note<br/>
         /// You can also use the [Get OpenAPI definition of Actor build](/api/v2/actor-build-openapi-json-get) endpoint (`/v2/actor-builds/{buildId}/openapi.json`) to get the OpenAPI definition for a build.<br/>
         /// :::

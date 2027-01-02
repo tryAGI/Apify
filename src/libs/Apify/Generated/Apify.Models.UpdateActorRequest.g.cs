@@ -54,7 +54,7 @@ namespace Apify
         public string? Title { get; set; }
 
         /// <summary>
-        ///
+        /// Deprecated. Use `defaultRunOptions.restartOnError` instead.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("restartOnError")]
         [global::System.Obsolete("This property marked as deprecated.")]

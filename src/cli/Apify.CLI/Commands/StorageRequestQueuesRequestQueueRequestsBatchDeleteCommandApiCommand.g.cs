@@ -16,7 +16,7 @@ internal static partial class StorageRequestQueuesRequestQueueRequestsBatchDelet
     private static Option<string> ContentType { get; } = new(
         name: @"--content-type")
     {
-        Description = @"",
+        Description = @"Media type of the request body. Must be `application/json`.",
         DefaultValueFactory = _ => "application/json",
     };
 

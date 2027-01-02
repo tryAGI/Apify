@@ -46,7 +46,10 @@ Get the OpenAPI definition for Actor builds. Two similar endpoints are available
 - [Get OpenAPI definition of Actor build](/api/v2/actor-build-openapi-json-get) (`/v2/actor-builds/{buildId}/openapi.json`): Requires only `buildId`.
 
 Get the OpenAPI definition for a specific Actor build.
-Authentication is based on the build's unique ID. No authentication token is required.
+
+This endpoint doesn't require the authentication token if the Actor is public or if the build's owner has
+[general resource access](https://docs.apify.com/account/collaboration/general-resource-access) set to
+**Anyone with ID can read**. Otherwise, the token must have access to the build.
 
 :::note
 

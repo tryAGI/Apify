@@ -4,8 +4,8 @@
 namespace Apify
 {
     /// <summary>
-    /// Tiered price-per-dataset-item pricing, keyed by subscription tier (e.g. `FREE`, `BRONZE`, `SILVER`, `GOLD`,<br/>
-    /// `PLATINUM`, `DIAMOND`). The actual price applied to a run is resolved from the user's tier.
+    /// Price per dataset item, keyed by discount tier. The response always includes `FREE`, `BRONZE`, `SILVER`,<br/>
+    /// and `GOLD`. `PLATINUM` and `DIAMOND` are included only if you own the Actor, have permission to modify the prices, or are on one of those tiers.
     /// </summary>
     public sealed partial class TieredPricingPerDatasetItem
     {
