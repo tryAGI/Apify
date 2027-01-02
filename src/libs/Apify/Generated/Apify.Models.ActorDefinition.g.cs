@@ -69,7 +69,7 @@ namespace Apify
         public string? DockerContextDir { get; set; }
 
         /// <summary>
-        /// The path to the README file for the Actor, relative to the `.actor/` directory.
+        /// The content of the Actor's README file. The `readme` field in `.actor/actor.json` holds a path, and the build replaces it with the file content.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("readme")]
         public string? Readme { get; set; }
@@ -87,7 +87,7 @@ namespace Apify
         public object? Output { get; set; }
 
         /// <summary>
-        /// The path to the CHANGELOG file displayed in the Actor's information tab, relative to the `.actor/` directory.
+        /// The content of the Actor's CHANGELOG file, displayed in the Actor's information tab. The `changelog` field in `.actor/actor.json` holds a path, and the build replaces it with the file content.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("changelog")]
         public string? Changelog { get; set; }
@@ -175,7 +175,7 @@ namespace Apify
         /// The path to the directory used as the Docker context when building the Actor, relative to the `.actor/` directory.
         /// </param>
         /// <param name="readme">
-        /// The path to the README file for the Actor, relative to the `.actor/` directory.
+        /// The content of the Actor's README file. The `readme` field in `.actor/actor.json` holds a path, and the build replaces it with the file content.
         /// </param>
         /// <param name="input">
         /// The input schema object, the full specification can be found in [Apify docs](https://docs.apify.com/platform/actors/development/actor-definition/input-schema)
@@ -184,7 +184,7 @@ namespace Apify
         /// The output schema object, the full specification can be found in [Apify docs](https://docs.apify.com/platform/actors/development/actor-definition/output-schema)
         /// </param>
         /// <param name="changelog">
-        /// The path to the CHANGELOG file displayed in the Actor's information tab, relative to the `.actor/` directory.
+        /// The content of the Actor's CHANGELOG file, displayed in the Actor's information tab. The `changelog` field in `.actor/actor.json` holds a path, and the build replaces it with the file content.
         /// </param>
         /// <param name="storages"></param>
         /// <param name="defaultMemoryMbytes">

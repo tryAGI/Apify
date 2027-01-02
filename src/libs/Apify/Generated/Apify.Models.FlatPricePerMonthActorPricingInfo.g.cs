@@ -5,7 +5,10 @@
 namespace Apify
 {
     /// <summary>
-    /// Rental pricing model, which is no longer supported.
+    /// Rental pricing model, which is no longer supported. Use `PAY_PER_EVENT`<br/>
+    /// (PayPerEventActorPricingInfo), `PRICE_PER_DATASET_ITEM`<br/>
+    /// (PricePerDatasetItemActorPricingInfo) or `FREE` (FreeActorPricingInfo)<br/>
+    /// instead.
     /// </summary>
     public readonly partial struct FlatPricePerMonthActorPricingInfo : global::System.IEquatable<FlatPricePerMonthActorPricingInfo>
     {
